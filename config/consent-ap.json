@@ -1,6 +1,6 @@
 [
   {
-    "name": "OSLO-consent-ap",
+    "name": "consent",
     "type": "ap",
     "eap": "OSLO-Consent.eap",
     "diagram": "OSLO-Consent-remapped2DPV",
