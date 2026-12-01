@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Changed
+- Apply PascalCase and CamelCase
+- Replace abbreviations
+
+### Removed
+- Empty `ap-usageNote-nl` values
+- Empty `ap-usageNote-en` values
+- Empty `usageNote-nl` values
+- Empty `usageNote-en` values
+- Empty `ap-definition-en` values
+- Empty `ap-definition-nl` values
+- Empty `definition-en` values
+- Empty `definition-nl` values
+
 ## 2022-01-18
   - Added a filter to the datamodel so that it is possible to further specify the personal data which is required.
 
