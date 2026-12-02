@@ -20,6 +20,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Empty `ap-definition-nl` values
 - Empty `definition-en` values
 - Empty `definition-nl` values
+- Duplicate class LegalEntity
+
+### Added
+- Add EN tags to PurposeType
+- Add EN tags to DataSubjectType
+- Add EN tags to ConsentStatus
+- Add EN tags to ProcessingType
+- Add EN tags to PersonalDataType
+- Add EN tags to OrganisationalMeasure
+- Add EN tags to TechnicalMeasure
+- Add EN tags to IndicationMethodType
+- Add EN tags to DurationType
+- Add EN tags to LiveDataType
+- Add EN tags to TechnicalOrganisationalMeasure
+- Add EN tag to Organisation
 
 ## 2022-01-18
   - Added a filter to the datamodel so that it is possible to further specify the personal data which is required.

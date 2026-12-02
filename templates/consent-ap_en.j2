@@ -1,4 +1,4 @@
-{% extends "purl-ap2_en.j2" %}
+
 
 {% block summary %}
 <p>This application profile explains how terminology about consent should be used. By consent we mean the consent that is required from a person to process his personal data.</p>
@@ -10,5 +10,5 @@
 <p>The central class is, of course, Consent. </p>
 <p>Consent is requested by a DataController for the Processing of PersonalData of a DataSubject. </p>
 <p>For the Consent to be given, the DataSubject needs to be informed by a ConsentNotice of the Purpose and the kind of Processing that is involved. Consent can have a limited Duration. </p>
-<p>The model involves a class PersonalDataHandling to group all aspects of the processing of the data for which the DataSubject should give his Consent. Apart from the kind of PersonalData, the Purpose and type of Processing and the DataProcessor and/or possible Recipient, the Risks involved and the Rights of the DataSubject can be documented, as well as the Technical or Organizational Measures that were taken to ensure the data privacy and security. </p>   
+<p>The model involves a class PersonalDataHandling to group all aspects of the processing of the data for which the DataSubject should give his Consent. Apart from the kind of PersonalData, the Purpose and type of Processing and the DataProcessor and/or possible Recipient, the Risks involved and the Rights of the DataSubject can be documented, as well as the Technical or Organizational Measures that were taken to ensure the data privacy and security. </p>
 {% endblock %}
