@@ -21,6 +21,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Empty `definition-en` values
 - Empty `definition-nl` values
 - Duplicate class LegalEntity
+- Parents of enums TechnicalOrganisationalMeasure and OrganisationalMeasure
 
 ### Added
 - Add EN tags to PurposeType
