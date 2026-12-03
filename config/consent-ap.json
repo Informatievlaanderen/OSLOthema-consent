@@ -1,20 +1,20 @@
 [
-{
-  "name": "OSLO-consent-ap",
-  "type": "ap",
-  "eap": "OSLO-Consent.eap",
-  "diagram": "OSLO-Consent-remapped2DPV",
-  "template": "consent-ap_en.j2",
-  "title": "Consent (Application Profile)",
-  "publication-state": "https://data.vlaanderen.be/id/concept/StandaardStatus/KandidaatStandaard",
-  "publication-date": "2022-11-01",
-  "license": "https://data.vlaanderen.be/id/licentie/modellicentie-gratis-hergebruik/v1.0",
-  "contributors-file": "stakeholders.csv",
-  "contributors-column": "MijnKolom",
-  "site": "site-skeleton/consent-ap",
-  "feedbackurl": "https://github.com/Informatievlaanderen/OSLOthema-consent/issues",
-  "standaardregisterurl": "https://purl.eu",
-  "translation":  [
+  {
+    "name": "consent",
+    "type": "ap",
+    "eap": "OSLO-Consent.eap",
+    "diagram": "OSLO-Consent-remapped2DPV",
+    "template": "consent-ap_en.j2",
+    "title": "Consent (Application Profile)",
+    "publication-state": "https://data.vlaanderen.be/id/concept/StandaardStatus/KandidaatStandaard",
+    "publication-date": "2022-11-01",
+    "license": "https://data.vlaanderen.be/id/licentie/modellicentie-gratis-hergebruik/v1.0",
+    "contributors-file": "stakeholders.csv",
+    "contributors-column": "MijnKolom",
+    "site": "site-skeleton/consent-ap",
+    "feedbackurl": "https://github.com/Informatievlaanderen/OSLOthema-consent/issues",
+    "standaardregisterurl": "https://purl.eu",
+    "translation": [
       {
         "language": "en",
         "template": "consent-ap_en.j2",
@@ -30,5 +30,5 @@
         "mergefile": "consent-ap_nl_merged.jsonld"
       }
     ]
-}
+  }
 ]
